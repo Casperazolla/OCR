@@ -134,7 +134,7 @@ def extract_pages_as_dict(file_path):
     else:
         raise ValueError(f"Unsupported file type: {ext}")
 
-
+#this project belongs to deepika
 def main():
     file_paths = [p for p in FILE_PATHS if p.strip()]  # ignore any blank entries
 
